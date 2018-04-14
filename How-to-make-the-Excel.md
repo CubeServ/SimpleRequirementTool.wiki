@@ -11,13 +11,13 @@ The following is noted from a German new Excel 2013 version. So there may be som
 10. Decide in which cell the number of the last created unique ID shall be stored. Name this cell lastID.
 11. Create a sheet wher you want to store the requirements. Name it as you like.
 12. Add new headers in row 10 (Or in the row specified by the constant lngHeaderRow. In the following it is assumed that you add all header texts in the row that is specified in constant lngHeaderRow. This is currently 10, because this gives 9 columns at the top that you can fill with whatever content you need.
-12.1 Add a header text for the unique ID in column 1 (Or in the column specified by the constant lngIDColumn). You can name it as you want.
+12.1. Add a header text for the unique ID in column 1 (Or in the column specified by the constant lngIDColumn). You can name it as you want.
 - You may see A, B, C, ... for the columns. In that case A is column 1, B column 2, ...
-12.2 Add a header text for the heading numbers (1, 1.1, 3.2.1 ...) in column 2 (Or in the column specified in constant lngGliederungColumn). You can name it as you want. 
-12.3 Add a header text for the requirements in column 3 (Or in the column specified in constant lngAnforderungColumn). You can name it a you want.
-12.4 Add a header text for the details of the requirements (This will be printed in brackets in the Word export) in column 4 (Or in the column specified in constant lngDetailColumn). You can name it as you want.
-12.5 Column 5 is currently not used by the macros. The experience is, that it helps to have a column with comments regarding the handling of the requirement. In that case you can call it comment. The contentof this column will not be accessed by the Macros and not be exported to Word. So enter whatever heading text you want in column 5.
-12.6 Add a header text for the internal information of the layer in column 6 (Or in the column specified in constant lngEbeneColumn). You can name it as you want.
-12.7 Add a header text for the internal information of the status regarding development and tests in column 7 (Or in the column specified in constant lngStatusColumn). You can name it as you want.
-12.8 Add a header text for the internal information of the status of the requirement itself in column 8 (Or in the column specified in constant lngReqStatusColumn). You can name it as you want.
+12.2. Add a header text for the heading numbers (1, 1.1, 3.2.1 ...) in column 2 (Or in the column specified in constant lngGliederungColumn). You can name it as you want. 
+12.3. Add a header text for the requirements in column 3 (Or in the column specified in constant lngAnforderungColumn). You can name it a you want.
+12.4. Add a header text for the details of the requirements (This will be printed in brackets in the Word export) in column 4 (Or in the column specified in constant lngDetailColumn). You can name it as you want.
+12.5. Column 5 is currently not used by the macros. The experience is, that it helps to have a column with comments regarding the handling of the requirement. In that case you can call it comment. The contentof this column will not be accessed by the Macros and not be exported to Word. So enter whatever heading text you want in column 5.
+12.6. Add a header text for the internal information of the layer in column 6 (Or in the column specified in constant lngEbeneColumn). You can name it as you want.
+12.7. Add a header text for the internal information of the status regarding development and tests in column 7 (Or in the column specified in constant lngStatusColumn). You can name it as you want.
+12.8. Add a header text for the internal information of the status of the requirement itself in column 8 (Or in the column specified in constant lngReqStatusColumn). You can name it as you want.
 The columns specified in 12.6, 12.7 and 12.9 are used internally. You may make this column ssmall or invisible or protect the content, as it should not be edited by the user.
