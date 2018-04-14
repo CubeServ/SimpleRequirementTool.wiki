@@ -42,3 +42,15 @@ If you did this, the new context menu items will only be shown if you run the ma
     End Sub
 
 Refer to the official Microsoft documentation "Automatically run a macro when opening a workbook" (https://support.office.com/en-us/article/automatically-run-a-macro-when-opening-a-workbook-1e55959b-e077-4c88-a696-c3017600db44)
+
+The internally used version has some further convenience coding to make sure that the fields with settings are always protected. This will lead to an error message whenever you open the file. You may outcomment the problematic coding. For this go to 
+
+    Sub BlattEinstellungenSchuetzen()
+      ' Rainer Winkler CubeServ 13.03.2012
+      ' Die ID wird vom Makro hochgezählt, darum darf der Schutz nur für den Anwender gelten
+      ActiveWorkbook.Sheets("Einstellungen").Protect UserInterfaceOnly:=True
+      ' ActiveSheet.Protect UserInterfaceOnly:=True
+    End Sub
+
+and outcomment the ActiveSheet statement by adding a '
+
