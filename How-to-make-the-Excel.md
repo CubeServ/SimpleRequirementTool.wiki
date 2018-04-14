@@ -22,3 +22,21 @@ The following is noted from a German new Excel 2013 version. So there may be som
 21. Add a header text for the internal information of the status of the requirement itself in column 8 (Or in the column specified in constant lngReqStatusColumn). You can name it as you want.
 
 The columns specified in 19 to 21 are used internally. You may make this columns small or invisible or protect the content, as it should not be edited by the user.
+
+If you did this, the new context menu items will only be shown if you run the macro that adds it. You may want to have this done automatically. For this make a double click on your worksheet in the VBA explorer and add the following code:
+
+    Private Sub Workbook_Open()
+      ' Rainer Winkler CubeServ 13.03.2012
+      RequirementFunctions.KontextmenueErgaenzen
+      RequirementFunctions.NeuesMenue
+      ' Der Schutz muss so sein, dass das Makro die ID ändern darf
+      ' Darum wird der Schutz hier auch dann gesetzt, wenn er dieses bereits ist
+      RequirementFunctions.BlattEinstellungenSchuetzen
+    End Sub
+    Private Sub Workbook_BeforeClose(Cancel As Boolean)
+      ' Rainer Winkler CubeServ 13.03.2012
+      ' Wenn das Workbook geschlossen wird sollen die Menus wieder
+      ' entfernt werden.
+      RequirementFunctions.KontextmenueZuruecksetzen
+      RequirementFunctions.NeuesMenueLoeschen
+    End Sub
