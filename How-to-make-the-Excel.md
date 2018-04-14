@@ -40,3 +40,5 @@ If you did this, the new context menu items will only be shown if you run the ma
       RequirementFunctions.KontextmenueZuruecksetzen
       RequirementFunctions.NeuesMenueLoeschen
     End Sub
+
+Refer to the official Microsoft documentation "Automatically run a macro when opening a workbook" (https://support.office.com/en-us/article/automatically-run-a-macro-when-opening-a-workbook-1e55959b-e077-4c88-a696-c3017600db44)
