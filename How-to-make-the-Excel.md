@@ -11,8 +11,7 @@ The following is noted from a German new Excel 2013 version. So there may be som
 10. Decide in which cell the number of the last created unique ID shall be stored. Name this cell lastID.
 11. Create a sheet wher you want to store the requirements. Name it as you like.
 12. Add new headers in row 10 (Or in the row specified by the constant lngHeaderRow. In the following it is assumed that you add all header texts in the row that is specified in constant lngHeaderRow. This is currently 10, because this gives 9 columns at the top that you can fill with whatever content you need.
-12.1. Add a header text for the unique ID in column 1 (Or in the column specified by the constant lngIDColumn). You can name it as you want.
-- You may see A, B, C, ... for the columns. In that case A is column 1, B column 2, ...
+12.1. Add a header text for the unique ID in column 1 (Or in the column specified by the constant lngIDColumn). You can name it as you want. You may see A, B, C, ... for the columns. In that case A is column 1, B column 2, ...
 12.2. Add a header text for the heading numbers (1, 1.1, 3.2.1 ...) in column 2 (Or in the column specified in constant lngGliederungColumn). You can name it as you want. 
 12.3. Add a header text for the requirements in column 3 (Or in the column specified in constant lngAnforderungColumn). You can name it a you want.
 12.4. Add a header text for the details of the requirements (This will be printed in brackets in the Word export) in column 4 (Or in the column specified in constant lngDetailColumn). You can name it as you want.
