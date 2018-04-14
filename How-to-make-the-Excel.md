@@ -54,3 +54,6 @@ The internally used version has some further convenience coding to make sure tha
 
 and outcomment the ActiveSheet statement by adding a '
 
+Congratulations! You successfully created your first SimpleRequirementTool Excel file. You should have needed about 30 minutes do to this. You know exactly what is in the file and you can use any Excel template that has the look and feel that is commonly used in your company.
+
+Not working? Search whether your problem is described in one of the open or closed issues. If not, just open a new one.
