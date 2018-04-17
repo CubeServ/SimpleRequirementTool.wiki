@@ -20,6 +20,7 @@ The following is noted from a German new Excel 2013 version. So there may be som
 19. Add a header text for the internal information of the layer in column 6 (Or in the column specified in constant lngEbeneColumn). You can name it as you want.
 20. Add a header text for the internal information of the status regarding development and tests in column 7 (Or in the column specified in constant lngStatusColumn). You can name it as you want.
 21. Add a header text for the internal information of the status of the requirement itself in column 8 (Or in the column specified in constant lngReqStatusColumn). You can name it as you want.
+22. Add a new tabstrip with documentation. Refer to the wiki page Documentation on what to enter here.
 
 The columns specified in 19 to 21 are used internally. You may make this columns small or invisible or protect the content, as it should not be edited by the user.
 
