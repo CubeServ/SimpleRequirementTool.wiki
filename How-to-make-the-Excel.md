@@ -24,21 +24,22 @@ The following is noted from a German new Excel 2013 version. So there may be som
 
 The columns specified in 19 to 21 are used internally. You may make this columns small or invisible or protect the content, as it should not be edited by the user.
 
-If you did this, the new context menu items will only be shown if you run the macro that adds it. You may want to have this done automatically. For this make a double click on your worksheet in the VBA explorer and add the following code:
+If you did this, the new context menu items will only be shown if you run the macro that adds it. You may want to have this done automatically. For this make a double click on your worksheet in the VBA explorer and add the code from SimpleRequirementToolWorksheetCode.cls:
 
     Private Sub Workbook_Open()
-      ' Rainer Winkler CubeServ 13.03.2012
-      RequirementFunctions.KontextmenueErgaenzen
+      ' Rainer Winkler CubeServ 13.March.2012
+      ' Add menut items to the context menu
+      RequirementFunctions.AddSimpleReqMenuToConextMenu
       RequirementFunctions.NeuesMenue
       ' Der Schutz muss so sein, dass das Makro die ID ändern darf
       ' Darum wird der Schutz hier auch dann gesetzt, wenn er dieses bereits ist
       RequirementFunctions.BlattEinstellungenSchuetzen
     End Sub
     Private Sub Workbook_BeforeClose(Cancel As Boolean)
-      ' Rainer Winkler CubeServ 13.03.2012
-      ' Wenn das Workbook geschlossen wird sollen die Menus wieder
-      ' entfernt werden.
-      RequirementFunctions.KontextmenueZuruecksetzen
+      ' Rainer Winkler CubeServ 13.March.2012
+      ' Remove the menu items when the workbook is closed
+      ' It is save to run this method manually. But it may remove context menu items from other projects too
+      RequirementFunctions.ResetContextMenuChanges
       RequirementFunctions.NeuesMenueLoeschen
     End Sub
 
